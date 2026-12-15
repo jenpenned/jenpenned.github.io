@@ -1,0 +1,112 @@
+const projects = [
+  {
+    outlet: "APM Reports/MPR News",
+    title: "Testing the limits",
+    caption:"TK",
+    url: "https://www.apmreports.org/story/2022/07/28/gs-labs-covid-testing-accused-of-sloppiness-fraud-profiteering",
+    video: "img/projects/gs-labs-map.mp4",
+    alt: "testing facility with banner that reads 'GS Labs, Covid-19 rapid testing, 20 min results'",
+    skills: ["Reporting", "Writing", "Data analysis", "Graphics"],
+    category: "investigative"
+  },
+  {
+    outlet: "L.A. Times",
+    title: "You're getting vaccinated! Now what?",
+    caption: "",
+    url: "https://www.latimes.com/projects/covid-19-vaccine-timeline-first-second-dose-dos-donts/#nt=0000016a-0e43-dffa-a76b-3f6bfa3f0001-showMedia-liI3promoMedium-contentFooter",
+    media: "img/projects/vaxxy.gif",
+    alt: "animated anthropomorphic triangle getting vaccinated",
+    skills: ["JS", "CSS", "HTML", "Illustrator", "After Effects"],
+    category: "graphics-illustration"
+  },
+  {
+    outlet: "APM Reports/STLPR/The Marshall Project",
+    title: "St. Louis Unsolved Homicides",
+    caption: "",
+    url: "https://www.apmreports.org/collection/st-louis-unsolved-homicides",
+    media: "img/projects/stl-homicides.png",
+    alt: "collage of St. Louis metropolitan police department officers investigating homicides",
+    skills: ["Data analysis", "Reporting"],
+    category: "investigative"
+  },
+  {
+    outlet: "APM Reports/MPR News",
+    title: "Deaths, neglect, calls for help: Group home boom overwhelms a Twin Cities suburb",
+    caption:"TK",
+    url: "https://www.apmreports.org/story/2026/03/25/group-home-911-calls-brooklyn-park-police",
+    media: "img/projects/mn-homes-map.png",
+    alt: "Map of MN cities showing the density fo group home facilities",
+    skills: ["Reporting", "Writing", "Data analysis", "Graphics"],
+    category: "investigative"
+  },
+  {
+    outlet: "APM Reports/MPR News",
+    title: "Many Minnesotans don’t value aquatic plants. The state’s lakes are paying a price.",
+    url: "https://www.mprnews.org/story/2026/09/14/many-minnesotans-dont-value-aquatic-plants-the-states-lakes-are-paying-a-price",
+    media: "img/projects/mn-lakeshore.gif",
+    alt: "Animated infographic of how aquatic plants protect the lakeshore and benefit the habitat",
+    skills: ["Graphics"],
+    category: "graphics-illustration"
+  },
+  {
+    outlet: "L.A. Times",
+    title: "The 'No-Nos' of Tule Lake",
+    caption: "",
+    url: "https://www.latimes.com/projects/japanese-americans-incarcerated-us-world-war-ii-camp-speak-out/#nt=0000016a-0e43-dffa-a76b-3f6bfa3f0001-showMedia-liI5promoMedium-contentFooter",
+    media: "img/projects/tule-lake.jpeg",
+    alt: "archival photo of WWII incarceration camp for Japanese Americans",
+    skills: ["Reporting", "Writing", "HTML", "CSS", "Illustrator"],
+    category: "graphics-illustration"
+  },
+  {
+    outlet: "L.A. Times",
+    title: "Something is killing gray whales. Is it a sign of oceans in peril?",
+    caption: "TK",
+    url: "https://www.latimes.com/projects/gray-whale-deaths-how-humans-climate-change-hurt-oceans/",
+    video: "img/projects/whales.mp4",
+    alt: "video showing map of gray whale strandings from Mexico to the Arctic by month",
+    skills: ["JS", "Mapbox", "CSS", "HTML"],
+    category: "mapping"
+  },
+  {
+    outlet: "L.A. Times",
+    title: "How often do California recalls succeed?",
+    caption: "",
+    url: "https://www.latimes.com/projects/california-recall-history-insights-from-elections-petitions/?f#nt=0000016a-0e43-dffa-a76b-3f6bfa3f0001-showMedia-liI0promoMedium-contentFooter",
+    media: "img/projects/recalls.jpeg",
+    imgClass: "recalls",
+    alt: "icons showing 179 petitions, 11 recall votes, and 6 recalls",
+    skills: ["JS", "HTML", "CSS", "Illustrator"],
+    category: "data-viz"
+  },
+  {
+    outlet: "L.A. Times",
+    title: "California harbor porpoises on the rebound",
+    caption: "",
+    url: "https://www.latimes.com/projects/porpoise-rebound-after-california-ban-gill-fishing-nets/",
+    video: "img/projects/porpoise.mp4",
+    alt: "animated watercolor illo of a porpoise surfacing and disappearing under the waves",
+    skills: ["Reporting", "Writing", "HTML", "CSS", "Graphics"],
+    category: "graphics-illustration"
+  },
+  {
+    outlet: "L.A. Times",
+    title: "How coronaviruses replicate inside you",
+    caption: "",
+    url: "https://www.latimes.com/projects/how-coronavirus-invade-cells-replicates/",
+    media: "img/projects/coronavirus.jpeg",
+    alt: "coronavirus schema",
+    skills: ["Reporting", "Writing", "Graphics"],
+    category: "graphics-illustration"
+  },
+  {
+    outlet: "L.A. Times",
+    title: "Two Thai artifacts are on their way home",
+    caption: "",
+    url: "https://www.latimes.com/california/story/2021-03-26/archaeologist-thai-artifacts-san-francisco-asian-art-museum",
+    media: "img/projects/lintels.jpeg",
+    alt: "photo of a stone lintel",
+    skills: ["Reporting", "Writing"],
+    category: "investigative"
+  }
+];

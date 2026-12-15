@@ -1,85 +1,52 @@
 $(document).ready(function(){
 
-  console.log("hello begin jquery =)");
+  function renderWork(items) {
+    const html = items.map(item => {
+      const mediaTag = item.video
+        ? `<video onloadedmetadata="this.muted = true" playsinline autoplay muted loop aria-label="${item.alt}"><source src="${item.video}" type="video/mp4"></video>`
+        : `<img src="${item.media}" class="img-responsive ${item.imgClass || ''}" alt="${item.alt}"/>`;
+
+      const skillPills = item.skills.map(s => `<span>${s}</span>`).join("");
+
+      return `
+        <div class="item">
+          <div class="imageContainer">
+            <a href="${item.url}" target="_blank" rel="noopener">${mediaTag}</a>
+          </div>
+          <div class="blurbContainer card-meta">
+            <span class="outlet">${item.outlet}</span>
+            <h3 class="hed"><a href="${item.url}" target="_blank" rel="noopener">${item.title}</a></h3>
+            ${item.caption ? `<p class="caption">${item.caption}</p>` : ''}
+            <div class="skills">${skillPills}</div>
+          </div>
+        </div>
+      `;
+    }).join("");
+
+    $("#work").html(html);
+  }
+
+  renderWork(projects);
 
   $("#workButton").on('click', function(){
-    $("#workButton").addClass('selected');
-    $("#aboutButton").removeClass('selected');
-    $("#work").css('display','grid').css('transition','0.2s');
-    $("#play").css('display','none');
-    $("#about").css('display','none');
+    $("nav li").removeClass('selected');
+    $(this).addClass('selected');
+    $("#work").css('display', 'grid');
+    $("#play, #about").hide();
   });
 
   $("#playButton").on('click', function(){
-    $("#playButton").addClass('selected');
-    $("#work").css('display','none');
-    $("#play").css('display','block').css('transition','0.2s');
-    $("#about").css('display','none');
+    $("nav li").removeClass('selected');
+    $(this).addClass('selected');
+    $("#play").show();
+    $("#work, #about").hide();
   });
 
   $("#aboutButton").on('click', function(){
-    $("#aboutButton").addClass('selected');
-    $("#workButton").removeClass('selected');
-    // var app = document.getElementById('intro');
-    // var typewriter = new
-    // Typewriter(app, {
-    //   loop: false,
-    //   delay: 75,
-    // });
-    // typewriter
-    // .pauseFor(1200)
-    // .typeString('<strong>Hello world! </strong>')
-    // .pauseFor(60)
-    // .typeString('Welcome to my site.')
-    // .start();
-    $("#work").css('display','none');
-    $("#play").css('display','none');
-    $("#about").css('display','block').css('transition','0.2s');
-  });
-
-	// Make Work page current page
-	$("#workPage").attr("class", "currentPage");
-
-  $(".btn-gslabs").click(function(){
-    $(".gslabs").collapse('toggle');
-    $(".btn-gslabs").toggleClass('active');
-  });
-
-  $(".btn-recall").click(function(){
-    $(".recall").collapse('toggle');
-    $(".btn-recall").toggleClass('active');
-  });
-  $(".btn-whales").click(function(){
-    $(".whales").collapse('toggle');
-    $(".btn-whales").toggleClass('active');
-  });
-  $(".btn-lintel").click(function(){
-    $(".lintel").collapse('toggle');
-    $(".btn-lintel").toggleClass('active');
-  });
-  $(".btn-vaxxy").click(function(){
-    $(".vaxxy").collapse('toggle');
-    $(".btn-vaxxy").toggleClass('active');
-  });
-  $(".btn-tule").click(function(){
-    $(".tule").collapse('toggle');
-    $(".btn-tule").toggleClass('active');
-  });
-  $(".btn-porpoise").click(function(){
-    $(".porpoise").collapse('toggle');
-    $(".btn-porpoise").toggleClass('active');
-  });
-  $(".btn-virus").click(function(){
-    $(".virus").collapse('toggle');
-    $(".btn-virus").toggleClass('active');
-  });
-  $(".btn-murre").click(function(){
-    $(".murre").collapse('toggle');
-    $(".btn-murre").toggleClass('active');
-  });
-  $(".btn-lead").click(function(){
-    $(".lead").collapse('toggle');
-    $(".btn-lead").toggleClass('active');
+    $("nav li").removeClass('selected');
+    $(this).addClass('selected');
+    $("#about").show();
+    $("#work, #play").hide();
   });
 
 });
