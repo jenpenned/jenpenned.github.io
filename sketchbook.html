@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Urban Sketching</title>
+
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <link href="css/style.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Same header as index.html -->
+  <div class="header">
+    <div class="contact-bar">
+      <div class="contact">
+        <a href="mailto:jen.penned@gmail.com"><img alt="illustrated envelope icon" src="img/email.png" class="contact-icon"></a>
+      </div>
+      <div class="contact">
+        <a href="https://twitter.com/jenpenned"><img src="img/twitter.png" alt="illustrated twitter icon" class="contact-icon"></a>
+      </div>
+      <div class="contact">
+        <a href="https://instagram.com/jenpenned"><img src="img/instagram.png" alt="illustrated instagram icon" class="contact-icon"></a>
+      </div>
+    </div>
+    <h1 class="head">Jennifer Lu</h1>
+    <p class="subhead">Data & Graphics Journalist</p>
+  </div>
+
+  <!-- Links back to your main portfolio tabs -->
+  <nav>
+    <ul>
+      <li><a href="index.html">WORK</a></li>
+      <li><a href="index.html#play">PLAY</a></li>
+    </ul>
+  </nav>
+
+  <main class="sketchbook-page">
+    <p class="section-intro">I carry a small watercolor kit wherever I go because you never know when you'll see something sketchable. Because the answer is always. Guaranteed. </p>
+
+    <div id="myCarousel" class="carousel slide" data-ride="carousel" data-interval="false">
+      <ol class="carousel-indicators">
+        <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+        <li data-target="#myCarousel" data-slide-to="1"></li>
+        <li data-target="#myCarousel" data-slide-to="2"></li>
+        <li data-target="#myCarousel" data-slide-to="3"></li>
+        <li data-target="#myCarousel" data-slide-to="4"></li>
+      </ol>
+
+      <!-- Wrapper for slides -->
+      <div class="carousel-inner">
+        <div class="item active">
+          <img src="img/drawings/olvera.jpg" alt="watercolor sketch of people dancing at LA Plaza">
+            <div class="carousel-text">
+              <h3></h3>
+              <p>Nocturne from the L.A. Plaza where people danced late into the hot summer night.</p>
+            </div>
+        </div>
+
+        <div class="item">
+          <img src="img/drawings/hike.jpg" alt="watercolor sketch of a path leading to large boulders in the distance">
+          <div class="carousel-text">
+            <h3></h3>
+            <p>Trekked and sketched in Topanga State Park. I hiked for this view.</p>
+          </div>
+        </div>
+
+        <div class="item">
+          <img src="img/drawings/nightmarket.jpg" alt="Tong yuan and sticky tofu at the night market.">
+          <div class="carousel-text">
+            <h3></h3>
+            <p>Of all the delicious things I ate at the 通化街 night market, I still think about this stinky tofu. Perfection.</p>
+          </div>
+        </div>
+
+      <div class="item">
+        <img src="img/drawings/pasadena-playhouse.jpg" alt="Watercolor sketch of the Pasadena Playhouse with a banner for 'The Great Leap'">
+        <div class="carousel-text">
+          <h3></h3>
+          <p>When you make the trip across town, it's only natural to also make a sketch.</p>
+        </div>
+      </div>
+
+      <div class="item">
+        <img src="img/drawings/halloween.png" alt="Digital sketches of a baby in a robot costume, a dog in a cowboy costume and a girl in a pac man console costume">
+        <div class="carousel-text">
+          <h3></h3>
+          <p>This is not an urban sketch, but I was very impressed with the Halloween costumes I saw at the Little Tokyo community event.</p>
+        </div>
+      </div>
+
+    </div>
+
+      <!-- Left and right controls -->
+      <a class="left carousel-control" href="#myCarousel" data-slide="prev">
+        <span class="glyphicon glyphicon-chevron-left"></span>
+        <span class="sr-only">Previous</span>
+      </a>
+      <a class="right carousel-control" href="#myCarousel" data-slide="next">
+        <span class="glyphicon glyphicon-chevron-right"></span>
+        <span class="sr-only">Next</span>
+      </a>
+    </div>
+  </main>
+
+  <!-- Required for Bootstrap 3 carousel controls -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+</html>
