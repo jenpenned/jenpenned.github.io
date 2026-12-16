@@ -1,9 +1,9 @@
 const playProjects = [
   {
     title: "My Sketchbook",
-    caption: "I got into urban sketching a while back and can't leave home without a sketchbook now. Also I can talk to you all day about art supplies.",
+    caption: "I got into urban sketching a while back and can't leave home without a sketchbook now. Also I can talk to you about art supplies all day long.",
     url: "sketchbook.html",
-    media: "img/play/kit.jpg", 
+    media: "img/play/kit.jpg",
     alt: "Watercolor and ink drawing of my sketching kit, consisting of a watercolor palette, two fountain pens, and some other art supplies."
   },
   {

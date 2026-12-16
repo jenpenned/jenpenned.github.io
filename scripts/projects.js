@@ -6,7 +6,7 @@ const projects = [
     url: "https://www.apmreports.org/story/2022/07/28/gs-labs-covid-testing-accused-of-sloppiness-fraud-profiteering",
     video: "img/projects/gs-labs-map.mp4",
     alt: "testing facility with banner that reads 'GS Labs, Covid-19 rapid testing, 20 min results'",
-    skills: ["Reporting", "Writing", "Data analysis", "Graphics"],
+    skills: ["Reporting", "Data analysis", "Mapping", "Graphics"],
     category: "investigative"
   },
   {
@@ -16,7 +16,7 @@ const projects = [
     url: "https://www.latimes.com/projects/covid-19-vaccine-timeline-first-second-dose-dos-donts/#nt=0000016a-0e43-dffa-a76b-3f6bfa3f0001-showMedia-liI3promoMedium-contentFooter",
     media: "img/projects/vaxxy.gif",
     alt: "animated anthropomorphic triangle getting vaccinated",
-    skills: ["JS", "CSS", "HTML", "Illustrator", "After Effects"],
+    skills: ["Illustration", "Animation", "Interactive"],
     category: "graphics-illustration"
   },
   {
@@ -26,7 +26,7 @@ const projects = [
     url: "https://www.apmreports.org/collection/st-louis-unsolved-homicides",
     media: "img/projects/stl-homicides.png",
     alt: "collage of St. Louis metropolitan police department officers investigating homicides",
-    skills: ["Data analysis", "Reporting"],
+    skills: ["Reporting", "Data analysis", "Mapping"],
     category: "investigative"
   },
   {
@@ -36,7 +36,7 @@ const projects = [
     url: "https://www.apmreports.org/story/2026/03/25/group-home-911-calls-brooklyn-park-police",
     media: "img/projects/mn-homes-map.png",
     alt: "Map of MN cities showing the density fo group home facilities",
-    skills: ["Reporting", "Writing", "Data analysis", "Graphics"],
+    skills: ["Reporting", "Data analysis", "Mapping", "Graphics"],
     category: "investigative"
   },
   {
@@ -45,7 +45,7 @@ const projects = [
     url: "https://www.mprnews.org/story/2026/09/14/many-minnesotans-dont-value-aquatic-plants-the-states-lakes-are-paying-a-price",
     media: "img/projects/mn-lakeshore.gif",
     alt: "Animated infographic of how aquatic plants protect the lakeshore and benefit the habitat",
-    skills: ["Graphics"],
+    skills: ["Illustration", "Animation"],
     category: "graphics-illustration"
   },
   {
@@ -55,7 +55,7 @@ const projects = [
     url: "https://www.latimes.com/projects/japanese-americans-incarcerated-us-world-war-ii-camp-speak-out/#nt=0000016a-0e43-dffa-a76b-3f6bfa3f0001-showMedia-liI5promoMedium-contentFooter",
     media: "img/projects/tule-lake.jpeg",
     alt: "archival photo of WWII incarceration camp for Japanese Americans",
-    skills: ["Reporting", "Writing", "HTML", "CSS", "Illustrator"],
+    skills: ["Reporting", "Illustration", "Web design"],
     category: "graphics-illustration"
   },
   {
@@ -65,7 +65,7 @@ const projects = [
     url: "https://www.latimes.com/projects/gray-whale-deaths-how-humans-climate-change-hurt-oceans/",
     video: "img/projects/whales.mp4",
     alt: "video showing map of gray whale strandings from Mexico to the Arctic by month",
-    skills: ["JS", "Mapbox", "CSS", "HTML"],
+    skills: ["Mapping", "Interactive"],
     category: "mapping"
   },
   {
@@ -76,7 +76,7 @@ const projects = [
     media: "img/projects/recalls.jpeg",
     imgClass: "recalls",
     alt: "icons showing 179 petitions, 11 recall votes, and 6 recalls",
-    skills: ["JS", "HTML", "CSS", "Illustrator"],
+    skills: ["Data analysis", "Graphics", "Interactive", "Web design"],
     category: "data-viz"
   },
   {
@@ -86,7 +86,7 @@ const projects = [
     url: "https://www.latimes.com/projects/porpoise-rebound-after-california-ban-gill-fishing-nets/",
     video: "img/projects/porpoise.mp4",
     alt: "animated watercolor illo of a porpoise surfacing and disappearing under the waves",
-    skills: ["Reporting", "Writing", "HTML", "CSS", "Graphics"],
+    skills: ["Reporting", "Graphics", "Illustration", "Web design"],
     category: "graphics-illustration"
   },
   {
@@ -96,7 +96,7 @@ const projects = [
     url: "https://www.latimes.com/projects/how-coronavirus-invade-cells-replicates/",
     media: "img/projects/coronavirus.jpeg",
     alt: "coronavirus schema",
-    skills: ["Reporting", "Writing", "Graphics"],
+    skills: ["Reporting", "Illustration", "Web design"],
     category: "graphics-illustration"
   },
   {
@@ -106,7 +106,7 @@ const projects = [
     url: "https://www.latimes.com/california/story/2021-03-26/archaeologist-thai-artifacts-san-francisco-asian-art-museum",
     media: "img/projects/lintels.jpeg",
     alt: "photo of a stone lintel",
-    skills: ["Reporting", "Writing"],
+    skills: ["Reporting"],
     category: "investigative"
   }
 ];
