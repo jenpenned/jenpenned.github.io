@@ -156,14 +156,17 @@ nav li.selected {
 #work {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 36px;
+  column-gap: 36px;
+  row-gap: 36px;
 }
 
 /* ====== Story & Project Cards (Shared by #work and #play-grid) ====== */
 .item {
   width: 100%;
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-row: span 5;
+  grid-template-rows: subgrid;
+  row-gap: 0;
 }
 
 .imageContainer {
@@ -186,14 +189,13 @@ img.recalls {
 .blurbContainer,
 .card-meta {
   width: 100%;
-  padding-top: 12px;
-  flex: 1;
-  display: flex;
-  flex-direction: column;
+  display: contents;
+
 }
 
 .outlet {
   display: block;
+  padding-top: 12px;
   font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 500;
@@ -207,7 +209,6 @@ img.recalls {
   font-weight: 600;
   font-size: 20px;
   line-height: 1.25;
-  min-height: 2.5em;
   margin: 4px 0 6px;
 }
 
@@ -225,7 +226,6 @@ img.recalls {
   font-family: var(--font-sans);
   font-size: 14px;
   line-height: 1.45;
-  min-height: 5.8em;
   color: #4a4e57;
   margin: 0 0 10px;
 }
@@ -233,8 +233,8 @@ img.recalls {
 .skills {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
-  margin-top: auto;
+  align-content: flex-start;
+  gap: 8px;
 }
 
 .skills span {

@@ -16,7 +16,7 @@ const projects = [
     url: "https://www.latimes.com/projects/covid-19-vaccine-timeline-first-second-dose-dos-donts/#nt=0000016a-0e43-dffa-a76b-3f6bfa3f0001-showMedia-liI3promoMedium-contentFooter",
     media: "img/projects/vaxxy.gif",
     alt: "animated anthropomorphic triangle getting vaccinated",
-    skills: ["Illustration", "Animation", "Interactive"],
+    skills: ["Illustration", "Animation", "Interactive", "Web design"],
     category: "graphics-illustration"
   },
   {
@@ -97,7 +97,7 @@ const projects = [
     url: "https://www.latimes.com/projects/how-coronavirus-invade-cells-replicates/",
     media: "img/projects/coronavirus.jpeg",
     alt: "coronavirus schema",
-    skills: ["Reporting", "Illustration", "Web design"],
+    skills: ["Reporting", "Illustration"],
     category: "graphics-illustration"
   },
   {
